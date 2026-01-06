@@ -5,6 +5,7 @@ A machine learning pipeline for predicting earthquake severity (minor vs major) 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
 ## 🎯 Project Overview
 
@@ -47,7 +48,7 @@ nepal-earthquake-severity-prediction/
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/yourusername/nepal-earthquake-severity-prediction.git
+git clone https://github.com/AmanSinghNp/nepal-earthquake-severity-prediction.git
 cd nepal-earthquake-severity-prediction
 pip install -r requirements.txt
 ```
