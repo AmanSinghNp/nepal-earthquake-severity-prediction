@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Singh"
+  given-names: "Aman"
+title: "Nepal Earthquake Severity Prediction System"
+version: 1.0.1
+doi: 10.5281/zenodo.18158371
+date-released: 2026-01-06
+url: "https://github.com/AmanSinghNp/nepal-earthquake-severity-prediction"

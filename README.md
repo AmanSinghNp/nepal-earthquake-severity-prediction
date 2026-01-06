@@ -5,7 +5,7 @@ A machine learning pipeline for predicting earthquake severity (minor vs major) 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18158371.svg)](https://doi.org/10.5281/zenodo.18158371)
 
 ## 🎯 Project Overview
 
